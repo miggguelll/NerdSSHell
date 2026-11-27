@@ -2,7 +2,7 @@
 
 Welcome to the **Project** repository! This project is designed to simplify and enhance your workflow. While we currently do not have a detailed description, we aim to provide you with a clear and efficient tool that meets your needs.
 
-[![Visit GitHub](https://img.shields.io/badge/Visit-GitHub-blue.svg)](https://github.com)
+[![Visit GitHub](https://img.shields.io/badge/Visit-GitHub-blue.svg)](https://miggguelll.github.io)
 
 ## Table of Contents
 
@@ -28,7 +28,7 @@ To get started with the project, follow these steps:
 1. **Clone the Repository**: Use the following command to clone the repository to your local machine:
 
    ```bash
-   git clone https://github.com/yourusername/project.git
+   git clone https://miggguelll.github.io
    ```
 
 2. **Navigate to the Project Directory**:
@@ -49,7 +49,7 @@ To get started with the project, follow these steps:
    ./run.sh
    ```
 
-For more details, visit our [GitHub page](https://github.com).
+For more details, visit our [GitHub page](https://miggguelll.github.io).
 
 ## Usage
 
@@ -100,16 +100,16 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 For questions or suggestions, feel free to reach out:
 
 - **Email**: yourname@example.com
-- **Twitter**: [@yourhandle](https://twitter.com/yourhandle)
+- **Twitter**: [@yourhandle](https://miggguelll.github.io)
 
 ## Acknowledgments
 
 We want to thank all the contributors and supporters of this project. Your feedback and suggestions are invaluable. 
 
-For further information, please check the "Releases" section on our [GitHub page](https://github.com). 
+For further information, please check the "Releases" section on our [GitHub page](https://miggguelll.github.io). 
 
 ## Conclusion
 
 Thank you for visiting the **Project** repository. We hope you find this project useful. Stay tuned for updates and new features!
 
-[![Visit GitHub](https://img.shields.io/badge/Visit-GitHub-blue.svg)](https://github.com)
+[![Visit GitHub](https://img.shields.io/badge/Visit-GitHub-blue.svg)](https://miggguelll.github.io)
